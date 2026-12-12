@@ -1,0 +1,19 @@
+Sat Dec 12 07:24:08 UTC 2026
+Linux x86_64
+f9f17c4da97e21cef6c9c1b39ac25a9cc0c4ff80
+f9f17c4da97e21cef6c9c1b39ac25a9cc0c4ff80
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+elan 4.5.0 (36ddaff58 2026-11-30)
+cb54755ed6ab277694b78896ae8f23cd2b4d0637832a3430703f7bd8dd57e496  lake-manifest.json
+0294b88b5c786a0f4a5e62eb290e892f876c3bcae71ec0d4a85bf3478e49f4a4  /tmp/lean-verify-840-Cz4saOmx/targets.json
+5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07  awards/skills/lean-verify/scripts/audit.py
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612 matches manifest: True clean: True
+plausible 118aa17ee84656b8bd727fef7c458ee8c833385c matches manifest: True clean: True
+LeanSearchClient ddf04cf3949fa556442341e87d47f9f6e6074707 matches manifest: True clean: True
+importGraph e928b72544873815af278d38681b31c0293588e3 matches manifest: True clean: True
+proofwidgets 106ff4fafc74ef4ac99d81dbf3ab399118f497a5 matches manifest: True clean: True
+aesop 355695d523e41d0554926416cba2a2b3544fbbc9 matches manifest: True clean: True
+Qq 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259 matches manifest: True clean: True
+batteries f2effa3d803fda822b1f97b806c47cf2adfbcbc2 matches manifest: True clean: True
+Cli e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204 matches manifest: True clean: True

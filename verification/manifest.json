@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "project": {
+    "root": "/tmp/lean-verify-840-Cz4saOmx/sources/proof",
+    "repository": "https://github.com/lluiseriksson/jsp-000840-lean",
+    "commit": "f9f17c4da97e21cef6c9c1b39ac25a9cc0c4ff80",
+    "toolchain": "leanprover/lean4:v4.34.1"
+  },
+  "problems": [
+    {
+      "id": "JSP-000840",
+      "source": "https://www.erdosproblems.com/1010",
+      "requirements": [
+        {
+          "id": "range",
+          "description": "All natural n and t with t strictly less than floor(n/2), including zero excess and both parities.",
+          "targets": [
+            "main"
+          ],
+          "coverage": "full",
+          "evidence": "JSP000840/RademacherTuran.lean lines 10-14, report.md statement comparison and reference type check"
+        },
+        {
+          "id": "graph",
+          "description": "Every simple graph on n vertices with exactly floor(n^2/4) + t unordered edges.",
+          "targets": [
+            "main"
+          ],
+          "coverage": "full",
+          "evidence": "JSP000840/RademacherTuran.lean lines 10-14, SimpleGraph (Fin n) and edgeFinset.card"
+        },
+        {
+          "id": "triangles",
+          "description": "At least t times floor(n/2) distinct unordered triangles.",
+          "targets": [
+            "main"
+          ],
+          "coverage": "full",
+          "evidence": "JSP000840/RademacherTuran.lean lines 10-14, cliqueFinset 3 and the ordered count in Counts.lean"
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "main",
+      "problem": "JSP-000840",
+      "role": "theorem",
+      "module": "JSP000840.RademacherTuran",
+      "source": "JSP000840/RademacherTuran.lean",
+      "declaration": "JSP000840.erdos_1010"
+    }
+  ]
+}

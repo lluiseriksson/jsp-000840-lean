@@ -1,0 +1,183 @@
+{
+  "scope": "target_checks_only",
+  "semantic_verdict": "not_determined",
+  "preflight": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "f9f17c4da97e21cef6c9c1b39ac25a9cc0c4ff80",
+    "git_status": "",
+    "toolchain_file": "leanprover/lean4:v4.34.1",
+    "file_sha256": {
+      "JSP000840/RademacherTuran.lean": "fa8d9180fff877e06309b3561a9b055d7cf185a8da726191847c1824021ac8c4",
+      "lake-manifest.json": "cb54755ed6ab277694b78896ae8f23cd2b4d0637832a3430703f7bd8dd57e496",
+      "lakefile.lean": null,
+      "lakefile.toml": "8cd59ee68193a636d97109389bde45918c7c56694632588906f4a906751b79a5",
+      "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "commands": [
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "--version"
+      ],
+      "cwd": "/tmp/lean-verify-840-Cz4saOmx/sources/proof",
+      "log": "/tmp/lean-verify-840-Cz4saOmx/audit/run/version-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.064,
+      "log_sha256": "36526a338068c343bedff5daa38fec328b4f722df1e8f0b5d026d4f0f908f3a3"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "cwd": "/tmp/lean-verify-840-Cz4saOmx/sources/proof",
+      "log": "/tmp/lean-verify-840-Cz4saOmx/audit/run/version-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.615,
+      "log_sha256": "355a9a028f81641782d75d6e6b58dec70f29d2f61238a9e271690259d9bf5680"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "build",
+        "+JSP000840.RademacherTuran"
+      ],
+      "cwd": "/tmp/lean-verify-840-Cz4saOmx/sources/proof",
+      "log": "/tmp/lean-verify-840-Cz4saOmx/audit/run/0000-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.915,
+      "log_sha256": "b577f09b5cb6bb1d1da4e835bd1abe7d7321274a0b27c1d20a1f4524dc027cf1"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/tmp/lean-verify-840-Cz4saOmx/sources/proof/JSP000840/RademacherTuran.lean"
+      ],
+      "cwd": "/tmp/lean-verify-840-Cz4saOmx/sources/proof",
+      "log": "/tmp/lean-verify-840-Cz4saOmx/audit/run/0000-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.766,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/tmp/lean-verify-840-Cz4saOmx/audit/run/Audit0000.lean"
+      ],
+      "cwd": "/tmp/lean-verify-840-Cz4saOmx/sources/proof",
+      "log": "/tmp/lean-verify-840-Cz4saOmx/audit/run/0000-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.767,
+      "log_sha256": "fe3a070a8123485a93ecccc6c041f1cdbb211c799cb9151946a804267276c412"
+    }
+  ],
+  "targets": [
+    {
+      "id": "main",
+      "declaration": "JSP000840.erdos_1010",
+      "audit_file": "/tmp/lean-verify-840-Cz4saOmx/audit/run/Audit0000.lean",
+      "audit_sha256": "d57a02a855a4be00e59c18d56a88c9c7425dcd7bfff895f8e4729ace0a1c6048",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "build",
+            "+JSP000840.RademacherTuran"
+          ],
+          "cwd": "/tmp/lean-verify-840-Cz4saOmx/sources/proof",
+          "log": "/tmp/lean-verify-840-Cz4saOmx/audit/run/0000-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 0.915,
+          "log_sha256": "b577f09b5cb6bb1d1da4e835bd1abe7d7321274a0b27c1d20a1f4524dc027cf1"
+        },
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/tmp/lean-verify-840-Cz4saOmx/sources/proof/JSP000840/RademacherTuran.lean"
+          ],
+          "cwd": "/tmp/lean-verify-840-Cz4saOmx/sources/proof",
+          "log": "/tmp/lean-verify-840-Cz4saOmx/audit/run/0000-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.766,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/tmp/lean-verify-840-Cz4saOmx/audit/run/Audit0000.lean"
+          ],
+          "cwd": "/tmp/lean-verify-840-Cz4saOmx/sources/proof",
+          "log": "/tmp/lean-verify-840-Cz4saOmx/audit/run/0000-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.767,
+          "log_sha256": "fe3a070a8123485a93ecccc6c041f1cdbb211c799cb9151946a804267276c412"
+        }
+      ]
+    }
+  ],
+  "mechanical_status": "standard_axioms_only",
+  "tool_versions": [
+    "Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)\n",
+    "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)\n"
+  ],
+  "after": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "f9f17c4da97e21cef6c9c1b39ac25a9cc0c4ff80",
+    "git_status": "",
+    "toolchain_file": "leanprover/lean4:v4.34.1",
+    "file_sha256": {
+      "JSP000840/RademacherTuran.lean": "fa8d9180fff877e06309b3561a9b055d7cf185a8da726191847c1824021ac8c4",
+      "lake-manifest.json": "cb54755ed6ab277694b78896ae8f23cd2b4d0637832a3430703f7bd8dd57e496",
+      "lakefile.lean": null,
+      "lakefile.toml": "8cd59ee68193a636d97109389bde45918c7c56694632588906f4a906751b79a5",
+      "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "inputs_stable": true,
+  "manifest_sha256": "1dfb59f6e008fd9eb281825d7d5805e837d9597eae0b7ef2400758128b61050a",
+  "script_sha256": "5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07",
+  "exit_code": 0
+}

@@ -1,0 +1,25 @@
+{
+  "ready_for_target_checks": true,
+  "issues": [],
+  "head": "f9f17c4da97e21cef6c9c1b39ac25a9cc0c4ff80",
+  "git_status": "",
+  "toolchain_file": "leanprover/lean4:v4.34.1",
+  "file_sha256": {
+    "JSP000840/RademacherTuran.lean": "fa8d9180fff877e06309b3561a9b055d7cf185a8da726191847c1824021ac8c4",
+    "lake-manifest.json": "cb54755ed6ab277694b78896ae8f23cd2b4d0637832a3430703f7bd8dd57e496",
+    "lakefile.lean": null,
+    "lakefile.toml": "8cd59ee68193a636d97109389bde45918c7c56694632588906f4a906751b79a5",
+    "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+  },
+  "manual_preconditions": [
+    "isolation and resource limits established",
+    "clean source build and trusted cache provenance recorded",
+    "actual dependency SHAs match fixed evidence",
+    "tool binaries are trusted and match the pinned toolchain",
+    "all untracked inputs and module/source mappings reviewed"
+  ],
+  "checker_compatibility": "not_probed; inspect pinned checker separately",
+  "manifest_sha256": "1dfb59f6e008fd9eb281825d7d5805e837d9597eae0b7ef2400758128b61050a",
+  "script_sha256": "5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07",
+  "exit_code": 0
+}

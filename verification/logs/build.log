@@ -1,0 +1,14 @@
+✔ [1275/1284] Built JSP000840.Defs (1.2s)
+✔ [1276/1284] Built JSP000840.Counts (1.7s)
+✔ [1277/1284] Built JSP000840.Arithmetic (3.0s)
+✔ [1278/1284] Built JSP000840.Cut (1.5s)
+✔ [1279/1284] Built JSP000840.Loss (1.7s)
+✔ [1280/1284] Built JSP000840.Structure (1.6s)
+✔ [1281/1284] Built JSP000840.Reduction (1.0s)
+✔ [1282/1284] Built JSP000840.RademacherTuran (1.2s)
+✔ [1283/1284] Built JSP000840 (1.1s)
+Build completed successfully (1284 jobs).
+
+real	0m13.775s
+user	0m17.425s
+sys	0m4.831s

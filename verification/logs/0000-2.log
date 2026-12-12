@@ -1,0 +1,280 @@
+JSP000840.erdos_1010 : ∀ (n t : Nat),
+  @LT.lt.{0} Nat instLTNat t
+      (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) →
+    ∀ (G : SimpleGraph.{0} (Fin n)),
+      @Eq.{1} Nat
+          (@Finset.card.{0} (Sym2.{0} (Fin n))
+            (@SimpleGraph.edgeFinset.{0} (Fin n) G
+              (@SimpleGraph.fintypeEdgeSet.{0} (Fin n) G (@Sym2.instFintype.{0} (Fin n) (Fin.fintype n))
+                fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b))))
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+            (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+              (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            t) →
+        @LE.le.{0} Nat instLENat
+          (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) t
+            (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+          (@Finset.card.{0} (Finset.{0} (Fin n))
+            (@SimpleGraph.cliqueFinset.{0} (Fin n) G (Fin.fintype n) (instDecidableEqFin n)
+              (fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b))
+              (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+theorem JSP000840.erdos_1010 : ∀ (n t : Nat),
+  @LT.lt.{0} Nat instLTNat t
+      (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) →
+    ∀ (G : SimpleGraph.{0} (Fin n)),
+      @Eq.{1} Nat
+          (@Finset.card.{0} (Sym2.{0} (Fin n))
+            (@SimpleGraph.edgeFinset.{0} (Fin n) G
+              (@SimpleGraph.fintypeEdgeSet.{0} (Fin n) G (@Sym2.instFintype.{0} (Fin n) (Fin.fintype n))
+                fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b))))
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+            (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+              (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            t) →
+        @LE.le.{0} Nat instLENat
+          (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) t
+            (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+          (@Finset.card.{0} (Finset.{0} (Fin n))
+            (@SimpleGraph.cliqueFinset.{0} (Fin n) G (Fin.fintype n) (instDecidableEqFin n)
+              (fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b))
+              (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) :=
+fun (n t : Nat)
+    (ht :
+      @LT.lt.{0} Nat instLTNat t
+        (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+    (G : SimpleGraph.{0} (Fin n))
+    (hm :
+      @Eq.{1} Nat
+        (@Finset.card.{0} (Sym2.{0} (Fin n))
+          (@SimpleGraph.edgeFinset.{0} (Fin n) G
+            (@SimpleGraph.fintypeEdgeSet.{0} (Fin n) G (@Sym2.instFintype.{0} (Fin n) (Fin.fintype n))
+              fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b))))
+        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+          (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+            (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+              (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          t)) =>
+  @Eq.mpr.{0}
+    (@LE.le.{0} Nat instLENat
+      (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) t
+        (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+      (@Finset.card.{0} (Finset.{0} (Fin n))
+        (@SimpleGraph.cliqueFinset.{0} (Fin n) G (Fin.fintype n) (instDecidableEqFin n)
+          (fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b))
+          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))))
+    (@LE.le.{0} Nat instLENat
+      (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) t
+        (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+      (@JSP000840.triangleCount.{0} (Fin n) (Fin.fintype n) G))
+    (@id.{0}
+      (@Eq.{1} Prop
+        (@LE.le.{0} Nat instLENat
+          (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) t
+            (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+          (@Finset.card.{0} (Finset.{0} (Fin n))
+            (@SimpleGraph.cliqueFinset.{0} (Fin n) G (Fin.fintype n) (instDecidableEqFin n)
+              (fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b))
+              (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))))
+        (@LE.le.{0} Nat instLENat
+          (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) t
+            (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+          (@JSP000840.triangleCount.{0} (Fin n) (Fin.fintype n) G)))
+      (@congrArg.{1, 1} Nat Prop
+        (@Finset.card.{0} (Finset.{0} (Fin n))
+          (@SimpleGraph.cliqueFinset.{0} (Fin n) G (Fin.fintype n) (instDecidableEqFin n)
+            (fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b))
+            (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+        (@JSP000840.triangleCount.{0} (Fin n) (Fin.fintype n) G)
+        (fun (_a : Nat) =>
+          @LE.le.{0} Nat instLENat
+            (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) t
+              (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+            _a)
+        (@Eq.symm.{1} Nat (@JSP000840.triangleCount.{0} (Fin n) (Fin.fintype n) G)
+          (@Finset.card.{0} (Finset.{0} (Fin n))
+            (@SimpleGraph.cliqueFinset.{0} (Fin n) G (Fin.fintype n) (instDecidableEqFin n)
+              (fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b))
+              (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          (@JSP000840.triangle_eq (Fin n) (Fin.fintype n) G (instDecidableEqFin n) fun (a b : Fin n) =>
+            Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b)))))
+    (@JSP000840.supersaturation n t
+      (@Or.inl
+        (@LT.lt.{0} Nat instLTNat t
+          (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+        (@Eq.{1} Nat
+          (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv) n
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+        ht)
+      (Fin n) (Fin.fintype n) (Fintype.card_fin n) G
+      (@Eq.mpr.{0}
+        (@LE.le.{0} Nat instLENat
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+            (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+              (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            t)
+          (@JSP000840.edgeCount.{0} (Fin n) (Fin.fintype n) G))
+        (@LE.le.{0} Nat instLENat
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+            (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+              (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            t)
+          (@Finset.card.{0} (Sym2.{0} (Fin n))
+            (@SimpleGraph.edgeFinset.{0} (Fin n) G
+              (@SimpleGraph.fintypeEdgeSet.{0} (Fin n) G (@Sym2.instFintype.{0} (Fin n) (Fin.fintype n))
+                fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b)))))
+        (@id.{0}
+          (@Eq.{1} Prop
+            (@LE.le.{0} Nat instLENat
+              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                  (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                    (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                t)
+              (@JSP000840.edgeCount.{0} (Fin n) (Fin.fintype n) G))
+            (@LE.le.{0} Nat instLENat
+              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                  (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                    (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                t)
+              (@Finset.card.{0} (Sym2.{0} (Fin n))
+                (@SimpleGraph.edgeFinset.{0} (Fin n) G
+                  (@SimpleGraph.fintypeEdgeSet.{0} (Fin n) G (@Sym2.instFintype.{0} (Fin n) (Fin.fintype n))
+                    fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b))))))
+          (@congrArg.{1, 1} Nat Prop (@JSP000840.edgeCount.{0} (Fin n) (Fin.fintype n) G)
+            (@Finset.card.{0} (Sym2.{0} (Fin n))
+              (@SimpleGraph.edgeFinset.{0} (Fin n) G
+                (@SimpleGraph.fintypeEdgeSet.{0} (Fin n) G (@Sym2.instFintype.{0} (Fin n) (Fin.fintype n))
+                  fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b))))
+            (fun (_a : Nat) =>
+              @LE.le.{0} Nat instLENat
+                (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                  (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                    (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                      (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                  t)
+                _a)
+            (@JSP000840.edge_eq (Fin n) (Fin.fintype n) G
+              (@SimpleGraph.fintypeEdgeSet.{0} (Fin n) G (@Sym2.instFintype.{0} (Fin n) (Fin.fintype n))
+                fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b)))))
+        (@Eq.mpr.{0}
+          (@LE.le.{0} Nat instLENat
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+              (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                  (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+              t)
+            (@Finset.card.{0} (Sym2.{0} (Fin n))
+              (@SimpleGraph.edgeFinset.{0} (Fin n) G
+                (@SimpleGraph.fintypeEdgeSet.{0} (Fin n) G (@Sym2.instFintype.{0} (Fin n) (Fin.fintype n))
+                  fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b)))))
+          (@LE.le.{0} Nat instLENat
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+              (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                  (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+              t)
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+              (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                  (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+              t))
+          (@id.{0}
+            (@Eq.{1} Prop
+              (@LE.le.{0} Nat instLENat
+                (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                  (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                    (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                      (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                  t)
+                (@Finset.card.{0} (Sym2.{0} (Fin n))
+                  (@SimpleGraph.edgeFinset.{0} (Fin n) G
+                    (@SimpleGraph.fintypeEdgeSet.{0} (Fin n) G (@Sym2.instFintype.{0} (Fin n) (Fin.fintype n))
+                      fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b)))))
+              (@LE.le.{0} Nat instLENat
+                (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                  (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                    (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                      (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                  t)
+                (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                  (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                    (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                      (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                  t)))
+            (@congrArg.{1, 1} Nat Prop
+              (@Finset.card.{0} (Sym2.{0} (Fin n))
+                (@SimpleGraph.edgeFinset.{0} (Fin n) G
+                  (@SimpleGraph.fintypeEdgeSet.{0} (Fin n) G (@Sym2.instFintype.{0} (Fin n) (Fin.fintype n))
+                    fun (a b : Fin n) => Classical.propDecidable (@SimpleGraph.Adj.{0} (Fin n) G a b))))
+              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                  (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                    (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                t)
+              (fun (_a : Nat) =>
+                @LE.le.{0} Nat instLENat
+                  (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                    (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                      (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                        (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                    t)
+                  _a)
+              hm))
+          (@le_refl.{0} Nat Nat.instPreorder
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+              (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                (@HPow.hPow.{0, 0, 0} Nat Nat Nat
+                  (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) n
+                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+              t)))))
+'JSP000840.erdos_1010' depends on axioms: [propext, Classical.choice, Quot.sound]
