@@ -1,0 +1,7 @@
+.lake/
+_tmp_awards/
+_refs/
+*.log
+
+/PLAN.md
+/COMPLETION_SUMMARY.md
